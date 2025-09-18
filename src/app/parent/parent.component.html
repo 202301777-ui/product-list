@@ -1,0 +1,6 @@
+<h2>Parent Component</h2> 
+<p>I will send a message to my child:</p>
+<app-child [message]="parentMessage"></app-child>
+<app-child (messageEvent)="receiveMessage($event)"></app-child> 
+<p>Message from Child: {{ childMessage }}</p>
+<app-child></app-child>
